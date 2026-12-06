@@ -1,9 +1,9 @@
 {
 "name": "jiotv-pro",
-"version": "1.0.2",
+"version": "1.0.3",
 "packageType": "mods",
 "appName": "JioTV Pro",
 "main": "index.js",
-"websiteURL": "https://192.168.0.17:5351",
+"websiteURL": "http://192.168.0.17:5350",
 "keys": ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaRewind", "MediaFastForward"]
 }
